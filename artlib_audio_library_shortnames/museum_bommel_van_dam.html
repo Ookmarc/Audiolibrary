@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Museum van Bommel van Dam – Artlib Audio Library</title>
+<style>
+:root{--paper:#f5f1e8;--ink:#111;--line:#b7b0a6;--hover:#ece6da;}
+*{box-sizing:border-box;}
+body{margin:0;padding:32px;background:var(--paper);font-family:"Courier New", Courier, monospace;color:var(--ink);}
+.page{max-width:1200px;margin:0 auto;}
+.topbar{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:18px;}
+.nav-button{display:inline-block;border:1px solid var(--ink);background:transparent;color:var(--ink);text-decoration:none;padding:8px 14px;}
+.nav-button:hover,.download-link:hover{background:var(--hover);}
+h1{text-align:center;letter-spacing:0.12em;margin:8px 0 36px;line-height:1.2;}
+.audio-table{width:100%;border-top:2px solid var(--ink);}
+.row{display:grid;grid-template-columns:minmax(0, 1.4fr) minmax(280px, 360px) 140px;gap:24px;padding:18px 10px;border-bottom:1px solid var(--line);align-items:center;}
+.header{font-weight:bold;border-bottom:2px solid var(--ink);padding-top:14px;padding-bottom:14px;}
+.section-row{display:block;padding:18px 10px 10px;border-bottom:1px solid var(--line);}
+.section-row h2{margin:0;font-size:1rem;letter-spacing:0.08em;text-transform:uppercase;}
+.text-col{line-height:1.7;min-width:0;word-break:break-word;white-space:pre-line;}
+.play-col,.download-col{text-align:center;}
+.play-col audio{width:100%;max-width:340px;display:block;margin:0 auto;}
+.download-link{display:inline-block;min-width:110px;text-decoration:none;border:1px solid var(--ink);padding:8px 12px;color:var(--ink);background:transparent;}
+.note{margin:26px 0 0;color:#57534b;line-height:1.8;}
+@media (max-width: 900px){
+.row{grid-template-columns:1fr;gap:12px;align-items:start;}
+.header{display:none;}
+.row:not(.header){padding:20px 0;}
+.section-row{padding:20px 0 10px;}
+.play-col,.download-col{text-align:left;}
+.play-col::before{content:"Audio";display:block;font-weight:bold;margin-bottom:8px;}
+.download-col::before{content:"Download";display:block;font-weight:bold;margin-bottom:8px;}
+}
+</style>
+</head>
+<body>
+<div class="page">
+<nav class="topbar">
+<a class="nav-button" href="index.html">Home</a>
+<a class="nav-button" href="algemene_instructies.html">Bibliotheek</a>
+<a class="nav-button" href="#onder">Over</a>
+</nav>
+<h1>Museum van Bommel van Dam</h1>
+<div class="audio-table">
+<div class="row header"><div>Tekst</div><div>Audio</div><div>Download</div></div><div class="section-row"><h2>Museum van Bommel van Dam</h2></div><div class="row">
+<div class="text-col">Museum van Bommel van Dam is gevestigd in het voormalig postkantoor.</div>
+<div class="play-col"><audio controls><source src="audio/4.1.mp3" type="audio/mpeg"></audio></div>
+<div class="download-col"><a class="download-link" href="audio/4.1.mp3" download>Download</a></div>
+</div><div class="row">
+<div class="text-col">Je luistert nu naar een gedicht van Chantal.</div>
+<div class="play-col"><audio controls><source src="audio/4.2.mp3" type="audio/mpeg"></audio></div>
+<div class="download-col"><a class="download-link" href="audio/4.2.mp3" download>Download</a></div>
+</div><div class="row">
+<div class="text-col">In heel Nederland kun je de knopen van Tajiri vinden. Open het project ‘De knopen van Tajiri’ om een geografisch overzicht te krijgen. Je kunt ook de 2e marker onderaan de routekaart aanzetten. Tip: In Baarlo, nog geen 10 kilometer hier vandaan, staan er een aantal op loopafstand van elkaar.</div>
+<div class="play-col"><audio controls><source src="audio/4.4.mp3" type="audio/mpeg"></audio></div>
+<div class="download-col"><a class="download-link" href="audio/4.4.mp3" download>Download</a></div>
+</div><div class="row">
+<div class="text-col">De beelden en installaties van Tirzo Martha (Curaçao, 1965) zijn over de hele wereld te zien en hebben allemaal iets gemeen: zij ontstaan vanuit maatschappelijke betrokkenheid en samenwerking. In 2024 maakte de kunstenaar een nieuw kunstwerk voor Venlo tijdens de tentoonstelling Tirzo Martha - Intensive Care in museum van Bommel van Dam. Dat deed hij niet alleen, maar samen met bezoekers en bewoners uit verschillende wijken in de gemeente Venlo.</div>
+<div class="play-col"><audio controls><source src="audio/4.5.mp3" type="audio/mpeg"></audio></div>
+<div class="download-col"><a class="download-link" href="audio/4.5.mp3" download>Download</a></div>
+</div><div class="row">
+<div class="text-col">Wat symboliseert groot Venlo voor jou? Met die vraag gingen de deelnemers aan de slag. Ze verzamelden objecten, voerden gesprekken en brachten deze verhalen samen in het grotendeels blauwe beeld. Van tradities als Gekke Maondaag en vastelaovend tot de grillen en de schoonheid van de Maas.</div>
+<div class="play-col"><audio controls><source src="audio/4.6.mp3" type="audio/mpeg"></audio></div>
+<div class="download-col"><a class="download-link" href="audio/4.6.mp3" download>Download</a></div>
+</div><div class="row">
+<div class="text-col">Het museum bezit een werk van Tajiri met de titel: Square Knot (of De Knoop). Dit werk maakt sinds 1993 deel uit van de collectie van het museum. Toen het museum in 2021 verhuisde naar de nieuwe locatie in het voormalige postkantoor, verhuisde ook Square Knot mee). Tajiri beschouwde zijn knopen als toegankelijk werk: hij wilde kunst maken die direct communiceert met de toeschouwer, zonder ingewikkelde uitleg. Voor hem waren knopen iets universeels, waarbij de schoonheid juist lag in de eenvoud én de kracht van de vorm.</div>
+<div class="play-col"><audio controls><source src="audio/4.7.mp3" type="audio/mpeg"></audio></div>
+<div class="download-col"><a class="download-link" href="audio/4.7.mp3" download>Download</a></div>
+</div><div class="row">
+<div class="text-col">De gevel van de parkentree en Duikbril zijn twee nieuwe eigentijdse ingrepen, een nieuwe tijdsslag. De directe link met het voormalige postkantoor is het gebruik van enveloppen. Enveloppen hebben een typisch herkenbaar vouwlijnenpatroon. Dit patroon is de onderlegger geweest voor de uitwerking van de nieuwe ingrepen. Een verbinding tussen de oude functie met de nieuwe museale invulling. Door het enveloppen patroon te abstraheren ontstaat een eigen herkenbaar lijnenspel. Het patroon is 3D waardoor er door schaduw een extra dieptewerking ontstaat. Dat patroon is ook zichtbaar aan de bamboe bekleding aan de binnenzijden van beide entrees, maar ook zichtbaar in het marmerloep op de begane grond en in het auditorium op de eerste verdieping.</div>
+<div class="play-col"><audio controls><source src="audio/4.8.mp3" type="audio/mpeg"></audio></div>
+<div class="download-col"><a class="download-link" href="audio/4.8.mp3" download>Download</a></div>
+</div>
+</div>
+<p class="note" id="onder">De website gebruikt nu de volledige scripttekst waar die beschikbaar is, met de originele audiobestandsnamen als directe links in dezelfde map als deze HTML-bestanden.</p>
+</div>
+</body>
+</html>

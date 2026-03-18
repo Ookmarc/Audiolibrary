@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Navigatie – Artlib Audio Library</title>
+<style>
+:root{--paper:#f5f1e8;--ink:#111;--line:#b7b0a6;--hover:#ece6da;}
+*{box-sizing:border-box;}
+body{margin:0;padding:32px;background:var(--paper);font-family:"Courier New", Courier, monospace;color:var(--ink);}
+.page{max-width:1200px;margin:0 auto;}
+.topbar{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:18px;}
+.nav-button{display:inline-block;border:1px solid var(--ink);background:transparent;color:var(--ink);text-decoration:none;padding:8px 14px;}
+.nav-button:hover,.download-link:hover{background:var(--hover);}
+h1{text-align:center;letter-spacing:0.12em;margin:8px 0 36px;line-height:1.2;}
+.audio-table{width:100%;border-top:2px solid var(--ink);}
+.row{display:grid;grid-template-columns:minmax(0, 1.4fr) minmax(280px, 360px) 140px;gap:24px;padding:18px 10px;border-bottom:1px solid var(--line);align-items:center;}
+.header{font-weight:bold;border-bottom:2px solid var(--ink);padding-top:14px;padding-bottom:14px;}
+.section-row{display:block;padding:18px 10px 10px;border-bottom:1px solid var(--line);}
+.section-row h2{margin:0;font-size:1rem;letter-spacing:0.08em;text-transform:uppercase;}
+.text-col{line-height:1.7;min-width:0;word-break:break-word;white-space:pre-line;}
+.play-col,.download-col{text-align:center;}
+.play-col audio{width:100%;max-width:340px;display:block;margin:0 auto;}
+.download-link{display:inline-block;min-width:110px;text-decoration:none;border:1px solid var(--ink);padding:8px 12px;color:var(--ink);background:transparent;}
+.note{margin:26px 0 0;color:#57534b;line-height:1.8;}
+@media (max-width: 900px){
+.row{grid-template-columns:1fr;gap:12px;align-items:start;}
+.header{display:none;}
+.row:not(.header){padding:20px 0;}
+.section-row{padding:20px 0 10px;}
+.play-col,.download-col{text-align:left;}
+.play-col::before{content:"Audio";display:block;font-weight:bold;margin-bottom:8px;}
+.download-col::before{content:"Download";display:block;font-weight:bold;margin-bottom:8px;}
+}
+</style>
+</head>
+<body>
+<div class="page">
+<nav class="topbar">
+<a class="nav-button" href="index.html">Home</a>
+<a class="nav-button" href="algemene_instructies.html">Bibliotheek</a>
+<a class="nav-button" href="#onder">Over</a>
+</nav>
+<h1>Navigatie</h1>
+<div class="audio-table">
+<div class="row header"><div>Tekst</div><div>Audio</div><div>Download</div></div><div class="section-row"><h2>Navigatie binnen</h2></div><div class="row">
+<div class="text-col">Scan het volgende object om het verhaal te vervolgen.</div>
+<div class="play-col"><audio controls><source src="audio/3.17.mp3" type="audio/mpeg"></audio></div>
+<div class="download-col"><a class="download-link" href="audio/3.17.mp3" download>Download</a></div>
+</div><div class="row">
+<div class="text-col">Scan het volgende schilderij om het verhaal te vervolgen.&nbsp;</div>
+<div class="play-col"><audio controls><source src="audio/3.18.mp3" type="audio/mpeg"></audio></div>
+<div class="download-col"><a class="download-link" href="audio/3.18.mp3" download>Download</a></div>
+</div><div class="row">
+<div class="text-col">Ga nu naar rechts.</div>
+<div class="play-col"><audio controls><source src="audio/3.20.mp3" type="audio/mpeg"></audio></div>
+<div class="download-col"><a class="download-link" href="audio/3.20.mp3" download>Download</a></div>
+</div><div class="row">
+<div class="text-col">Ga nu naar links.</div>
+<div class="play-col"><audio controls><source src="audio/3.21.mp3" type="audio/mpeg"></audio></div>
+<div class="download-col"><a class="download-link" href="audio/3.21.mp3" download>Download</a></div>
+</div><div class="row">
+<div class="text-col">Ga de trap op.</div>
+<div class="play-col"><audio controls><source src="audio/3.22.mp3" type="audio/mpeg"></audio></div>
+<div class="download-col"><a class="download-link" href="audio/3.22.mp3" download>Download</a></div>
+</div><div class="row">
+<div class="text-col">Ga je de trap af.</div>
+<div class="play-col"><audio controls><source src="audio/3.23.mp3" type="audio/mpeg"></audio></div>
+<div class="download-col"><a class="download-link" href="audio/3.23.mp3" download>Download</a></div>
+</div><div class="section-row"><h2>Route-instructies</h2></div><div class="row">
+<div class="text-col">Loop door naar het volgende punt.</div>
+<div class="play-col"><audio controls><source src="audio/5.1.mp3" type="audio/mpeg"></audio></div>
+<div class="download-col"><a class="download-link" href="audio/5.1.mp3" download>Download</a></div>
+</div><div class="row">
+<div class="text-col">Ga linksaf.</div>
+<div class="play-col"><audio controls><source src="audio/5.2.mp3" type="audio/mpeg"></audio></div>
+<div class="download-col"><a class="download-link" href="audio/5.2.mp3" download>Download</a></div>
+</div><div class="row">
+<div class="text-col">Steek de weg over.</div>
+<div class="play-col"><audio controls><source src="audio/5.3.mp3" type="audio/mpeg"></audio></div>
+<div class="download-col"><a class="download-link" href="audio/5.3.mp3" download>Download</a></div>
+</div><div class="row">
+<div class="text-col">De gedichten zijn ingesproken door Geffense kinderen
+ Nine en Davey.</div>
+<div class="play-col"><audio controls><source src="audio/5.4.mp3" type="audio/mpeg"></audio></div>
+<div class="download-col"><a class="download-link" href="audio/5.4.mp3" download>Download</a></div>
+</div><div class="row">
+<div class="text-col">Op deze steen kon je vroeger een gedicht lezen.
+Deze is helaas verdwenen maar je kunt het nu lezen én beluisteren in het mediapaneel.</div>
+<div class="play-col"><audio controls><source src="audio/5.5.mp3" type="audio/mpeg"></audio></div>
+<div class="download-col"><a class="download-link" href="audio/5.5.mp3" download>Download</a></div>
+</div>
+</div>
+<p class="note" id="onder">De website gebruikt nu de volledige scripttekst waar die beschikbaar is, met de originele audiobestandsnamen als directe links in dezelfde map als deze HTML-bestanden.</p>
+</div>
+</body>
+</html>

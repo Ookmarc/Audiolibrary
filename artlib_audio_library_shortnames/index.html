@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Artlib Audio Library</title>
+<style>
+:root{
+--paper:#f5f1e8; --ink:#1a1a1a; --line:#8f877a; --hover:#ece6da; --max-width:760px;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;min-height:100%;background:var(--paper);color:var(--ink);font-family:"Courier New", Courier, monospace;}
+body{display:flex;justify-content:center;padding:30px 20px 60px;background-image:radial-gradient(rgba(0,0,0,0.02) 0.6px,transparent 0.6px);background-size:5px 5px;}
+.page{width:100%;max-width:var(--max-width);text-align:center;}
+.topbar{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:18px;}
+.nav-button{display:inline-block;border:1px solid var(--ink);background:transparent;color:var(--ink);text-decoration:none;padding:8px 14px;}
+.nav-button:hover,.menu-button:hover{background:var(--hover);}
+.divider{border:0;border-top:1px solid var(--ink);margin:0 0 60px;}
+.hero{display:flex;flex-direction:column;align-items:center;gap:28px;}
+.title{margin:0;font-size:clamp(2rem,5vw,3.2rem);letter-spacing:0.12em;text-transform:uppercase;}
+.menu{display:flex;flex-direction:column;gap:14px;max-width:460px;width:100%;}
+.menu-button{display:block;border:none;background:transparent;color:var(--ink);text-decoration:none;font:inherit;font-size:clamp(1.05rem,2vw,1.35rem);padding:6px 10px;}
+.menu-button::before{content:"- [ ";}
+.menu-button::after{content:" ]";}
+.footer{margin-top:60px;padding-top:28px;border-top:1px dashed var(--line);text-align:left;}
+.footer p{margin:0 auto;max-width:640px;font-size:1rem;line-height:1.9;}
+</style>
+</head>
+<body>
+<main class="page">
+<nav class="topbar">
+<a class="nav-button" href="index.html">Home</a>
+<a class="nav-button" href="algemene_instructies.html">Bibliotheek</a>
+<a class="nav-button" href="#over">Over</a>
+</nav>
+<hr class="divider">
+<section class="hero">
+<h1 class="title">Artlib Audio Library</h1>
+<div class="menu">
+<a class="menu-button" href="algemene_instructies.html">Algemene instructies</a>
+<a class="menu-button" href="navigatie.html">Navigatie</a>
+<a class="menu-button" href="technische_hulp.html">Technische hulp</a>
+<a class="menu-button" href="museum_jan_cunen.html">Museum Jan Cunen</a>
+<a class="menu-button" href="museum_bommel_van_dam.html">Museum van Bommel van Dam</a>
+<a class="menu-button" href="museum_helmond.html">Museum Helmond</a>
+<a class="menu-button" href="kasteel_heeswijk.html">Kasteel Heeswijk</a>
+<a class="menu-button" href="ivo_van_dinther.html">Jan Cunen Ivo van Dinther</a>
+</div>
+</section>
+<footer class="footer" id="over">
+<p>
+De Artlib Audio Library is een eenvoudige interface om audiobestanden en scripts te bekijken.
+Vanuit deze pagina kunnen gebruikers later navigeren door categorieën, musea en audiocollecties.
+In een volgende stap koppelen we deze interface aan een database of aan mappenstructuren met audiofragmenten.
+</p>
+</footer>
+</main>
+</body>
+</html>
